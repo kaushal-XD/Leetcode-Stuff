@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/kaushal-XD/Leetcode-Stuff/tree/master/0278-first-bad-version) |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/kaushal-XD/Leetcode-Stuff/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 ## Linked List
 |  |
@@ -207,4 +208,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/kaushal-XD/Leetcode-Stuff/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/kaushal-XD/Leetcode-Stuff/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
